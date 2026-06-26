@@ -72,7 +72,7 @@ Meu foco é a interseção entre **tecnologia e educação** — ajudando empres
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | 🔥 [moodle-block_gamestreak](https://github.com/daniel13lima/moodle-block_gamestreak) | Um bloco de gamificação para o Moodle que incentiva o acesso diário dos alunos à plataforma através de um sistema de ofensivas (streaks) e conquistas | PHP · Moodle API · JavaScript |
-
+| 📊 [workflow-status-dashboard](https://github.com/daniel13lima/workflow-status-dashboard) | Template de dashboard estático integrado ao Google Sheets para acompanhar status, prazos, tarefas e processos em tempo real, com filtros, busca, cards de resumo e rolagem automática para uso em TVs e painéis. | HTML · CSS · JavaScript · Google Sheets · CSV |
 ---
 
 ## 📊 GitHub Stats
